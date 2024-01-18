@@ -1,1 +1,3 @@
-Custom Sidebar test
+* Homepage & Overview
+* Labs
+* Assessments
