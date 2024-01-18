@@ -1,6 +1,6 @@
-## • Homepage & Overview
+### • Homepage & Overview
 
-## • Labs
+### • Labs
 • Lab 01
 
-## • Assessments
+### • Assessments
