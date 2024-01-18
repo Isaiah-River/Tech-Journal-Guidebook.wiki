@@ -1,3 +1,3 @@
-# * Homepage & Overview
-# * Labs
-# * Assessments
+## • Homepage & Overview
+## • Labs
+## • Assessments
