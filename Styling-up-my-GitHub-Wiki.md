@@ -2,4 +2,4 @@
 ## Subheader
 ### Subsubheader
 
-<span style="font-family:Papyrus; font-size:4em;">LOVE!</span>
+<span style="color:red; font-size:4em;">LOVE!</span>
