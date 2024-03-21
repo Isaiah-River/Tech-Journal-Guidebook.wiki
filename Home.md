@@ -20,10 +20,10 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
     * [Customizing a stylish GitHub profile](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-customizing-a-stylish-github-profile-)
     * [Useful tools](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-useful-tools-)
 * [Sample Pages](https://github.com/Isaiah-River/TechJournalTemplate/wiki#sample-pages-)
-    * [Sample Home Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-home-page)
-    * [Sample Lab Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-lab-page)
-    * [Sample Project Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-project-page)
-    * [Sample Profile Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-profile-page)
+    * [Sample home page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-home-page)
+    * [Sample lab page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-lab-page)
+    * [Sample project page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-project-page)
+    * [Sample profile page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-profile-page)
 
 # Overview ❓  
 ### What is this repo for?
@@ -93,7 +93,7 @@ This repository serves as a template, and a resource for building well organized
 
 ## Sample Pages 📑 
 
-### [• Sample Home Page]()
+### [• Sample home page]()
 > This is a sample page for a home page (similar to the page you are looking at right now).
 >
 > Things that will need to be update or added:
@@ -101,7 +101,7 @@ This repository serves as a template, and a resource for building well organized
 > * Header image
 > * Course and lab description and topic overview
 
-### [• Sample Lab Page]()
+### [• Sample lab page]()
 > This is a sample page for a lab.
 >
 > Things that will need to be update or added:
@@ -111,7 +111,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample Project Page]()
+### [• Sample project page]()
 > This is a sample page for a project.
 >
 > Things that will need to be update or added:
@@ -122,7 +122,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample Profile Page]()
+### [• Sample profile page]()
 > This is a sample page for a custom profile.
 >
 > Things that will need to be update or added:
