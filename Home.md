@@ -30,7 +30,7 @@ This repository serves as a template, and a resource for building well organized
 * Useful tools
 
 ## Guide to Tech Journaling 📚 
-### [• Introduction to Markdown]()
+### [• Introduction to Markdown 🧑‍🎓]()
 > This is a basic guide to using Markdown.
 > 
 > What is covered in this:
@@ -41,7 +41,7 @@ This repository serves as a template, and a resource for building well organized
 > * Using emojis
 > * Adding files to wiki
 
-### [• Advanced Markdown techniques]()
+### [• Advanced Markdown techniques 👨‍🎓 ]()
 > This is a more advanced guide to using Markdown.
 > 
 > What is covered in this:
@@ -53,21 +53,21 @@ This repository serves as a template, and a resource for building well organized
 > * Specifying the theme an image is shown to
 > * Creating task lists
 
-### [• Creating custom sidebars & footers]()
+### [• Creating custom sidebars & footers 📝]()
 > An introduction in how to create a custom sidebar and footer (and keep them legible and accessible).
 > 
 > What is covered in this:
 > * Creating a custom sidebar
 > * Creating a custom footer
 
-### [• Organizing and putting together a clean tech journal]()
+### [• Organizing and putting together a clean tech journal ⭐]()
 > An overview on how to style and organize your tech journal in a clean fashion.
 > 
 > What is covered in this:
 > * Organizing your tech journal
 > * Creating a navigation for your page
 
-### [• Customizing a stylish GitHub profile]()
+### [• Customizing a stylish GitHub profile 🌟]()
 > An overview on how to set up and style your GitHub profile
 > 
 > What is covered in this:
@@ -75,7 +75,7 @@ This repository serves as a template, and a resource for building well organized
 > * Creating a tech stack
 > * GitHub achievements
 
-### [• Useful tools]()
+### [• Useful tools 🧰]()
 > A list of useful tools with examples.
 > 
 > Tools included:
