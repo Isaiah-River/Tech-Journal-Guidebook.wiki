@@ -87,7 +87,7 @@ This repository serves as a template, and a resource for building well organized
 > * Lab description and objective overview
 > * Steps and screenshots of the lab
 > * Deliverables and link to submission document
-> * Further Research
+> * Further research
 
 ### [• Sample Project Page]()
 > This is a sample page for a project.
@@ -98,13 +98,16 @@ This repository serves as a template, and a resource for building well organized
 > * Steps and screenshots of the project
 > * Build documentation
 > * Deliverables and link to submission document
-> * Further Research
+> * Further research
 
 ### [• Sample Profile Page]()
 > This is a sample page for a profile readme.
 >
 > Things that will need to be update or added:
-> * 
+> * About me
+> * Personal project
+> * Notable classes
+> * Tech stack
 
 <!--Back to Top button-->
 <p align="center";>
