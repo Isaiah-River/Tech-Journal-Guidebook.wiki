@@ -12,7 +12,7 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
 * [Overview](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#overview-)
     * [What is this repo for?](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#what-is-this-repo-for)
     * [Topic Coverage](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#topic-coverage)
-* [Guide to Tech Journaling]()
+* [Guide to Tech Journaling](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#guide-to-tech-journaling-)
     * [Introduction to Markdown](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#-introduction-to-markdown-)
     * [Advanced Markdown techniques](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#-advanced-markdown-techniques--)
     * [Creating custom sidebars & footers](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki#-creating-custom-sidebars--footers-)
