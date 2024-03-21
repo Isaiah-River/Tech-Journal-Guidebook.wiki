@@ -9,16 +9,21 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
 -->
 
 # Navigation 🗺️ 
-* [Course Overview]()
-    * [Course Description]()
-    * [Topic Coverage]()
-* [Course Progression]()
-    * [Labs]()
-        * [Lab 01 - Sample Lab]()
-    * [Solo Projects]()
-        * [Solo Project 01 - Sample Solo Project]()
-    * [Group Projects]()
-        * [Group Project 01 - Sample Group Project]()
+* [Overview](https://github.com/Isaiah-River/TechJournalTemplate/wiki#overview-)
+    * [What is this repo for?](https://github.com/Isaiah-River/TechJournalTemplate/wiki#what-is-this-repo-for)
+    * [Topic Coverage](https://github.com/Isaiah-River/TechJournalTemplate/wiki#topic-coverage)
+* [Guide to Tech Journaling]()
+    * [Introduction to Markdown](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-introduction-to-markdown-)
+    * [Advanced Markdown techniques](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-advanced-markdown-techniques--)
+    * [Creating custom sidebars & footers](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-creating-custom-sidebars--footers-)
+    * [Organizing and putting together a clean tech journal](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-organizing-and-putting-together-a-clean-tech-journal-)
+    * [Customizing a stylish GitHub profile](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-customizing-a-stylish-github-profile-)
+    * [Useful tools](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-useful-tools-)
+* [Sample Pages](https://github.com/Isaiah-River/TechJournalTemplate/wiki#sample-pages-)
+    * []()
+    * []()
+    * []()
+    * []()
 
 # Overview ❓  
 ### What is this repo for?
