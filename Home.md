@@ -38,7 +38,7 @@ This repository serves as a template, and a resource for building well organized
 * Templates for home, lab, and project pages
 
 ## Guide to Tech Journaling 📚 
-### [• Introduction to Markdown 🧑‍🎓](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Introduction-to-Markdown)
+### [• Introduction to Markdown 🧑‍🎓](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Introduction-to-Markdown)
 > This is a basic guide to using Markdown.
 > 
 > What is covered in this:
@@ -49,7 +49,7 @@ This repository serves as a template, and a resource for building well organized
 > * Using emojis
 > * Adding files to wiki
 
-### [• Advanced Markdown techniques 👨‍🎓 ](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Advanced-Markdown-techniques)
+### [• Advanced Markdown techniques 👨‍🎓 ](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Advanced-Markdown-techniques)
 > This is a more advanced guide to using Markdown.
 > 
 > What is covered in this:
@@ -61,21 +61,21 @@ This repository serves as a template, and a resource for building well organized
 > * Specifying the theme an image is shown to
 > * Creating task lists
 
-### [• Creating custom sidebars & footers 📝](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Creating-custom-sidebars-&-footers)
+### [• Creating custom sidebars & footers 📝](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Creating-custom-sidebars-&-footers)
 > An introduction in how to create a custom sidebar and footer (and keep them legible and accessible).
 > 
 > What is covered in this:
 > * Creating a custom sidebar
 > * Creating a custom footer
 
-### [• Organizing and putting together a clean tech journal ⭐](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Organizing-and-putting-together-a-clean-tech-journal)
+### [• Organizing and putting together a clean tech journal ⭐](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Organizing-and-putting-together-a-clean-tech-journal)
 > An overview on how to style and organize your tech journal in a clean fashion.
 > 
 > What is covered in this:
 > * Organizing your tech journal
 > * Creating a navigation for your page
 
-### [• Customizing a stylish GitHub profile 🌟](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Customizing-a-stylish-GitHub-profile)
+### [• Customizing a stylish GitHub profile 🌟](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Customizing-a-stylish-GitHub-profile)
 > An overview on how to set up and style your GitHub profile
 > 
 > What is covered in this:
@@ -83,7 +83,7 @@ This repository serves as a template, and a resource for building well organized
 > * Creating a tech stack
 > * GitHub achievements
 
-### [• Useful tools 🧰](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Useful-tools)
+### [• Useful tools 🧰](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Useful-tools)
 > A list of useful tools with examples.
 > 
 > Tools included:
@@ -93,7 +93,7 @@ This repository serves as a template, and a resource for building well organized
 
 ## Sample Pages 📑 
 
-### [• Sample home page 🏡](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Sample-Home-Page)
+### [• Sample home page 🏡](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Sample-Home-Page)
 > This is a sample page for a home page (similar to the page you are looking at right now).
 >
 > Things that will need to be update or added:
@@ -101,7 +101,7 @@ This repository serves as a template, and a resource for building well organized
 > * Header image
 > * Course and lab description and topic overview
 
-### [• Sample lab page 🥼](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Sample-Lab-Page)
+### [• Sample lab page 🥼](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Sample-Lab-Page)
 > This is a sample page for a lab.
 >
 > Things that will need to be update or added:
@@ -111,7 +111,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample project page 👨‍💻](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Sample-Project-Page)
+### [• Sample project page 👨‍💻](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Sample-Project-Page)
 > This is a sample page for a project.
 >
 > Things that will need to be update or added:
@@ -122,7 +122,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample profile page 🖼️](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Sample-Profile-Page)
+### [• Sample profile page 🖼️](https://github.com/Isaiah-River/Tech-Journal-Guidebook/wiki/Sample-Profile-Page)
 > This is a sample page for a custom profile.
 >
 > Things that will need to be update or added:
