@@ -1,5 +1,4 @@
 ## [Home](https://github.com/Isaiah-River/TechJournalTemplate/wiki)
-### [Overview](https://github.com/Isaiah-River/TechJournalTemplate/wiki#overview-)
 ### [Guide to tech journaling](https://github.com/Isaiah-River/TechJournalTemplate/wiki#guide-to-tech-journaling-)
 * [Introduction to Markdown](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Introduction-to-Markdown)
 * [Advanced Markdown techniques](https://github.com/Isaiah-River/TechJournalTemplate/wiki/Advanced-Markdown-techniques)
