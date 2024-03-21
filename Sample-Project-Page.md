@@ -13,7 +13,13 @@
 
 # Main project
 ## Overview
+
+Description
+
 ## Objectives
+* Objective 1
+* Objective 2
+* Objective 3
 
 ***
 
