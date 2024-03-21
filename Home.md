@@ -6,7 +6,7 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
 https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f51491-c12b-4164-89fb-c6a1ff4aa91f">
 </picture>
 
-# Navigation
+# Navigation 🗺️ 
 * [Course Overview]()
     * [Course Description]()
     * [Topic Coverage]()
@@ -18,7 +18,7 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
     * [Group Projects]()
         * [Group Project 01 - Sample Group Project]()
 
-# Overview
+# Overview ❓  
 ### What is this repo for?
 
 This repository serves as a template, and a resource for building well organized, detailed, and visually appealing tech journals. I made this resource as a documentation for myself, but also to allow for other students to have a resource that I very much wish I had when starting to use GitHub wikis for tech journaling.
@@ -29,7 +29,7 @@ This repository serves as a template, and a resource for building well organized
 * Templates for home and lab pages
 * Useful tools
 
-# Listings
+# Listings 🧻 
 ## Guide to Tech Journaling
 ### [• Introduction to Markdown]()
 > This is a basic guide to using Markdown.
