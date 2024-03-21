@@ -28,8 +28,9 @@ This repository serves as a template, and a resource for building well organized
 ### Topic Coverage
 
 * Using Markdown
-* Templates for home and lab pages
+* Effective organizing
 * Useful tools
+* Templates for home, lab, and project pages
 
 ## Guide to Tech Journaling 📚 
 ### [• Introduction to Markdown 🧑‍🎓]()
