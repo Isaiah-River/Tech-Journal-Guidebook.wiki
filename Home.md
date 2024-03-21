@@ -29,8 +29,7 @@ This repository serves as a template, and a resource for building well organized
 * Templates for home and lab pages
 * Useful tools
 
-# Listings 🧻 
-## Guide to Tech Journaling
+## Guide to Tech Journaling 📚 
 ### [• Introduction to Markdown]()
 > This is a basic guide to using Markdown.
 > 
@@ -84,7 +83,7 @@ This repository serves as a template, and a resource for building well organized
 > * Simple Icons
 
 
-## Sample Pages
+## Sample Pages 📑 
 
 ### [• Sample Home Page]()
 > This is a sample page for a home page (similar to the page you are looking at right now).
