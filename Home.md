@@ -67,7 +67,14 @@ This repository serves as a template, and a resource for building well organized
 > What is covered in this:
 > * Organizing your tech journal
 > * Creating a navigation for your page
+
+### [• Customizing a stylish GitHub profile]()
+> An overview on how to set up and style your GitHub profile
+> 
+> What is covered in this:
 > * Customizing your home page with a custom readme.md file
+> * Creating a tech stack
+> * GitHub achievements
 
 ## Sample Pages
 
