@@ -25,7 +25,7 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
     * [Sample project page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-project-page)
     * [Sample profile page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-profile-page)
 
-# Overview ❓  
+## Overview ❓  
 ### What is this repo for?
 
 This repository serves as a template, and a resource for building well organized, detailed, and visually appealing tech journals. I made this resource as a documentation for myself, but also to allow for other students to have a resource that I very much wish I had when starting to use GitHub wikis for tech journaling.
