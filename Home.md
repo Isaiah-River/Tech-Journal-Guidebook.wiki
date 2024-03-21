@@ -76,6 +76,14 @@ This repository serves as a template, and a resource for building well organized
 > * Creating a tech stack
 > * GitHub achievements
 
+### [• Useful tools]()
+> A list of useful tools with examples.
+> 
+> Tools included:
+> * Shields.io
+> * Simple Icons
+
+
 ## Sample Pages
 
 ### [• Sample Home Page]()
