@@ -108,7 +108,7 @@ This repository serves as a template, and a resource for building well organized
 > * Further research
 
 ### [• Sample Profile Page]()
-> This is a sample page for a profile readme.
+> This is a sample page for a custom profile.
 >
 > Things that will need to be update or added:
 > * About me
