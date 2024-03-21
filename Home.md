@@ -20,10 +20,10 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
     * [Customizing a stylish GitHub profile](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-customizing-a-stylish-github-profile-)
     * [Useful tools](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-useful-tools-)
 * [Sample Pages](https://github.com/Isaiah-River/TechJournalTemplate/wiki#sample-pages-)
-    * []()
-    * []()
-    * []()
-    * []()
+    * [Sample Home Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-home-page)
+    * [Sample Lab Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-lab-page)
+    * [Sample Project Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-project-page)
+    * [Sample Profile Page](https://github.com/Isaiah-River/TechJournalTemplate/wiki#-sample-profile-page)
 
 # Overview ❓  
 ### What is this repo for?
