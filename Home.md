@@ -93,7 +93,7 @@ This repository serves as a template, and a resource for building well organized
 
 ## Sample Pages 📑 
 
-### [• Sample home page]()
+### [• Sample home page 🏡]()
 > This is a sample page for a home page (similar to the page you are looking at right now).
 >
 > Things that will need to be update or added:
@@ -101,7 +101,7 @@ This repository serves as a template, and a resource for building well organized
 > * Header image
 > * Course and lab description and topic overview
 
-### [• Sample lab page]()
+### [• Sample lab page 🥼]()
 > This is a sample page for a lab.
 >
 > Things that will need to be update or added:
@@ -111,7 +111,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample project page]()
+### [• Sample project page 👨‍💻]()
 > This is a sample page for a project.
 >
 > Things that will need to be update or added:
@@ -122,7 +122,7 @@ This repository serves as a template, and a resource for building well organized
 > * Deliverables and link to submission document
 > * Further research
 
-### [• Sample profile page]()
+### [• Sample profile page 🖼️]()
 > This is a sample page for a custom profile.
 >
 > Things that will need to be update or added:
