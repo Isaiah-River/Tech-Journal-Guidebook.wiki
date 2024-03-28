@@ -1,1 +1,15 @@
-Introduction to Markdown
+# Navigation
+# Overview
+### What is Markdown?
+
+Markdown is one of the worlds most popular [markup languages](https://www.semrush.com/blog/markup-language/). It is the default edit mode for GitHub wikis, and quite possibly the most versatile out of the available options. A list of alternative edit languages can be viewed here, though I would recommend Markdown for creating your tech journals.
+
+### Using GitHub's wiki editor.
+
+The tools found within Github's Markdown editor make formatting straightforward and simple.
+
+| Tool | What it does | Example | Markdown Syntax |
+| ---- | ------------ | ------- | --------------- |
+|      | These three buttons create headers of different sizes. h1 being the largest, and h3 being the smallest.             |        |                 |
+|      |              |         |                 |
+
