@@ -10,6 +10,6 @@ The tools found within Github's Markdown editor make formatting straightforward 
 
 | Tool | What it does | Example | Markdown Syntax |
 | ---- | ------------ | ------- | --------------- |
-|      | These three buttons create headers of different sizes. h1 being the largest, h2 being slightly smaller, and h3 being the smallest.             |        |                 |
+|   ![image](https://github.com/Isaiah-River/Tech-Journal-Guidebook/assets/122812369/66a43c9c-63c2-4f57-803b-67bc6144e0c9)   | These three buttons create headers of different sizes. h1 being the largest, h2 being slightly smaller, and h3 being the smallest.             | <h1>h1</h1><br><h2>h2</h2><br><h3>h3</h3>       |    #h1<br><br><br><br>##h2<br><br><br><br>###h3             |
 |      |              |         |                 |
 
